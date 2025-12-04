@@ -1,0 +1,189 @@
+name: madshop_ui_potapkin
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: any
+  mask_text_input_formatter: ^2.0.0
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on te generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/icons/SplashScreen_icon.svg
+    - lib/assets/images/
+    - lib/assets/icons/darkBubleCreateAccount_icon.svg
+    - lib/assets/icons/darkBubleLoginLeft_icon.svg
+    - lib/assets/icons/darkBubleLoginRight_icon.svg
+    - lib/assets/icons/darkBublePassword_icon.svg
+    - lib/assets/icons/darkHeart_icon.svg
+    - lib/assets/icons/lightBubleCreateAccount_icon.svg
+    - lib/assets/icons/lightBubleLoginLeft_icon.svg
+    - lib/assets/icons/lightBubleLoginRight_icon.svg
+    - lib/assets/icons/lightBublePassword_icon.svg
+    - lib/assets/icons/noSelectedHome_icon.svg
+    - lib/assets/icons/noSelectedShoppingBar_icon.svg
+    - lib/assets/icons/noSelectedStrokeHeart_icon.svg
+    - lib/assets/icons/Trash_icon.svg
+
+    #flags
+    - lib/assets/icons/russianFlag_icon.svg
+    - lib/assets/icons/usaFlag_icon.svg
+    - lib/assets/icons/ukraineFlag_icon.svg
+    - lib/assets/icons/germanyFlag_icon.svg
+    - lib/assets/icons/franceFlag_icon.svg
+    - lib/assets/icons/italyFlag_icon.svg
+    - lib/assets/icons/spainFlag_icon.svg
+
+  fonts:
+    #Raleway
+    - family: Raleway
+      fonts:
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Thin.ttf
+          weight: 100
+        - asset: lib/assets/fonts/Raleway/static/Raleway-ExtraLight.ttf
+          weight: 200
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Light.ttf
+          weight: 300
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Regular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Medium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/Raleway/static/Raleway-SemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Bold.ttf
+          weight: 700
+        - asset: lib/assets/fonts/Raleway/static/Raleway-ExtraBold.ttf
+          weight: 800
+        - asset: lib/assets/fonts/Raleway/static/Raleway-Black.ttf
+          weight: 900
+        - asset: lib/assets/fonts/Raleway/static/Raleway-ThinItalic.ttf
+          weight: 100
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-LightItalic.ttf
+          weight: 300
+          style: italic
+       # - asset: lib/assets/fonts/Raleway/static/Raleway-RegularItalic.ttf
+       #   weight: 400
+       #   style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: lib/assets/fonts/Raleway/static/Raleway-BlackItalic.ttf
+          weight: 900
+          style: italic
+        - asset: lib/assets/fonts/Raleway/Raleway-VariableFont_wght.ttf
+        - asset: lib/assets/fonts/Raleway/Raleway-Italic-VariableFont_wght.ttf
+          style: italic
+    #Nunito Sans
+    - family: "Nunito Sans"
+      fonts:
+        - asset: lib/assets/fonts/Nunito_Sans/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf
+        - asset: lib/assets/fonts/Nunito_Sans/NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf
+          style: italic
+
+    # Poppins
+    - family: Poppins
+      fonts:
+        - asset: lib/assets/fonts/Poppins/Poppins-Thin.ttf
+          weight: 100
+        - asset: lib/assets/fonts/Poppins/Poppins-ExtraLight.ttf
+          weight: 200
+        - asset: lib/assets/fonts/Poppins/Poppins-Light.ttf
+          weight: 300
+        - asset: lib/assets/fonts/Poppins/Poppins-Regular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/Poppins/Poppins-Medium.ttf
+          weight: 500
+        - asset: lib/assets/fonts/Poppins/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: lib/assets/fonts/Poppins/Poppins-Bold.ttf
+          weight: 700
+        - asset: lib/assets/fonts/Poppins/Poppins-ExtraBold.ttf
+          weight: 800
+        - asset: lib/assets/fonts/Poppins/Poppins-Black.ttf
+          weight: 900
+        - asset: lib/assets/fonts/Poppins/Poppins-Italic.ttf
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-ThinItalic.ttf
+          weight: 100
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: lib/assets/fonts/Poppins/Poppins-BlackItalic.ttf
+          weight: 900
+          style: italic
+
